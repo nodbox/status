@@ -1,0 +1,105 @@
+# Страница статуса nodbox: https://status.nodbox.ru
+# Проверки идут из GitHub Actions, страница лежит на GitHub Pages: обе стоят вне
+# серверов nodbox и показывают сбой, даже когда недоступны сайт, панель и API.
+# Репозиторий публичный: внутренних адресов, секретов и данных клиентов здесь нет.
+owner: nodbox
+repo: status
+
+sites:
+  - name: Приложения клиентов
+    slug: apps
+    # Свободный адрес платформы: вход для приложений отвечает на него 404 сам.
+    # Любой другой ответ или молчание значит, что вход не работает.
+    url: https://status-check.ru-1.nodbox.app/
+    expectedStatusCodes: [404]
+    maxResponseTime: 10000
+  - name: API
+    slug: api
+    url: https://api.nodbox.ru/up
+    maxResponseTime: 10000
+  - name: Панель
+    slug: console
+    url: https://console.nodbox.ru/login
+    maxResponseTime: 10000
+  - name: Сайт
+    slug: site
+    url: https://nodbox.ru
+    maxResponseTime: 10000
+
+status-website:
+  cname: status.nodbox.ru
+  logoUrl: https://raw.githubusercontent.com/nodbox/status/main/assets/logo.svg
+  faviconSvg: https://raw.githubusercontent.com/nodbox/status/main/assets/logo.svg
+  name: Статус nodbox
+  introTitle: "Статус nodbox"
+  introMessage: "Работают ли приложения, API, панель и сайт. Проверка идёт сама каждые несколько минут и не зависит от серверов nodbox. Во время сбоя здесь появится запись: что затронуто и когда ждать новостей."
+  navbar:
+    - title: Статус
+      href: /
+    - title: nodbox.ru
+      href: https://nodbox.ru
+    - title: Поддержка
+      href: https://nodbox.ru/docs/help/support/
+
+i18n:
+  activeIncidents: Сбои сейчас
+  allSystemsOperational: Всё работает
+  incidentReport: "Сбой № $NUMBER: подробности →"
+  activeIncidentSummary: "Начался $DATE, сообщений: $POSTS"
+  incidentTitle: "Сбой № $NUMBER"
+  incidentDetails: Подробности
+  incidentFixed: Устранён
+  incidentOngoing: Продолжается
+  incidentOpenedAt: Начался
+  incidentClosedAt: Закончился
+  incidentViewOnGitHub: Открыть на GitHub и подписаться
+  incidentCommentSummary: "$DATE, $AUTHOR"
+  incidentBack: ← Ко всем сбоям
+  pastIncidents: Прошлые сбои
+  pastIncidentsResolved: "Устранён за $MINUTES мин, сообщений: $POSTS"
+  liveStatus: Сейчас
+  overallUptime: "Доступность: $UPTIME"
+  overallUptimeTitle: Доступность
+  averageResponseTime: "Среднее время ответа: $TIME мс"
+  averageResponseTimeTitle: Среднее время ответа
+  sevelDayResponseTime: Время ответа за 7 дней
+  responseTimeMs: Время ответа, мс
+  up: Работает
+  down: Не работает
+  degraded: Отвечает медленно
+  ms: мс
+  loading: Загружается
+  navGitHub: GitHub
+  footer: "Страница работает на [Upptime]($REPO) и не зависит от серверов nodbox"
+  rateLimitExceededTitle: Слишком много запросов
+  rateLimitExceededIntro: С твоего адреса открывали эту страницу слишком часто. Зайди через час.
+  rateLimitExceededWhatDoesErrorMean: Что это значит
+  rateLimitExceededErrorMeaning: Данные о сбоях страница берёт из GitHub, а он отвечает одному адресу не больше 60 раз в час.
+  rateLimitExceededErrorHowCanFix: Что сделать
+  rateLimitExceededErrorFix: Подожди час или открой страницу из другой сети. С токеном GitHub лимит выше.
+  rateLimitExceededGeneratePAT: Как выпустить токен GitHub
+  rateLimitExceededHasSet: Токен GitHub сохранён в этом браузере.
+  rateLimitExceededRemoveToken: Убрать токен
+  rateLimitExceededGitHubPAT: Токен GitHub
+  rateLimitExceededCopyPastePAT: Вставь токен
+  rateLimitExceededSaveToken: Сохранить токен
+  errorTitle: Данные не загрузились
+  errorIntro: GitHub не отдал сведения о статусе.
+  errorText: Обнови страницу через минуту.
+  errorHome: На главную
+  pastScheduledMaintenance: Прошлые работы
+  scheduledMaintenance: Плановые работы
+  scheduledMaintenanceSummaryStarted: "Начались $DATE, займут $DURATION мин"
+  scheduledMaintenanceSummaryStarts: "Начнутся $DATE, займут $DURATION мин"
+  startedAt: Начались
+  startsAt: Начнутся
+  duration: Длительность
+  durationMin: "$DURATION мин"
+  incidentCompleted: Завершены
+  incidentScheduled: Запланированы
+  duration24H: 24 ч
+  duration7D: 7 дней
+  duration30D: 30 дней
+  duration1Y: год
+  durationAll: всё время
+  locale: ru-RU
