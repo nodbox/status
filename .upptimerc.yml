@@ -8,6 +8,7 @@ repo: status
 sites:
   - name: Приложения клиентов
     slug: apps
+    icon: https://raw.githubusercontent.com/nodbox/status/main/assets/logo.svg
     # Свободный адрес платформы: вход для приложений отвечает на него 404 сам.
     # Любой другой ответ или молчание значит, что вход не работает.
     url: https://status-check.ru-1.nodbox.app/
@@ -15,14 +16,17 @@ sites:
     maxResponseTime: 10000
   - name: API
     slug: api
+    icon: https://raw.githubusercontent.com/nodbox/status/main/assets/logo.svg
     url: https://api.nodbox.ru/up
     maxResponseTime: 10000
   - name: Панель
     slug: console
+    icon: https://raw.githubusercontent.com/nodbox/status/main/assets/logo.svg
     url: https://console.nodbox.ru/login
     maxResponseTime: 10000
   - name: Сайт
     slug: site
+    icon: https://raw.githubusercontent.com/nodbox/status/main/assets/logo.svg
     url: https://nodbox.ru
     maxResponseTime: 10000
 
