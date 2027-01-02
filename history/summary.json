@@ -5,17 +5,20 @@
     "icon": "https://raw.githubusercontent.com/nodbox/status/main/assets/logo.svg",
     "slug": "apps",
     "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "94.66%",
+    "uptimeDay": "64.96%",
+    "uptimeWeek": "94.66%",
+    "uptimeMonth": "94.66%",
+    "uptimeYear": "94.66%",
     "time": 795,
-    "timeDay": 609,
+    "timeDay": 0,
     "timeWeek": 795,
     "timeMonth": 795,
     "timeYear": 795,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2027-01-02": 375,
+      "2027-01-01": 130
+    }
   },
   {
     "name": "API",
@@ -23,17 +26,20 @@
     "icon": "https://raw.githubusercontent.com/nodbox/status/main/assets/logo.svg",
     "slug": "api",
     "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "94.71%",
+    "uptimeDay": "65.29%",
+    "uptimeWeek": "94.71%",
+    "uptimeMonth": "94.71%",
+    "uptimeYear": "94.71%",
     "time": 913,
-    "timeDay": 870,
+    "timeDay": 0,
     "timeWeek": 913,
     "timeMonth": 913,
     "timeYear": 913,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2027-01-02": 375,
+      "2027-01-01": 125
+    }
   },
   {
     "name": "Панель",
@@ -41,17 +47,20 @@
     "icon": "https://raw.githubusercontent.com/nodbox/status/main/assets/logo.svg",
     "slug": "console",
     "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "94.76%",
+    "uptimeDay": "65.63%",
+    "uptimeWeek": "94.76%",
+    "uptimeMonth": "94.76%",
+    "uptimeYear": "94.76%",
     "time": 1228,
-    "timeDay": 1071,
+    "timeDay": 0,
     "timeWeek": 1228,
     "timeMonth": 1228,
     "timeYear": 1228,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2027-01-02": 375,
+      "2027-01-01": 120
+    }
   },
   {
     "name": "Сайт",
@@ -65,7 +74,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1443,
-    "timeDay": 1062,
+    "timeDay": 0,
     "timeWeek": 1443,
     "timeMonth": 1443,
     "timeYear": 1443,
